@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>关西及熊野半岛15天优化路书 V11</title>
+  <style>
+    :root {
+      --ink: #211c18;
+      --muted: #756d64;
+      --paper: #f6f0e6;
+      --paper-2: #fbf8f0;
+      --line: #ded2bf;
+      --green: #27685a;
+      --green-2: #dceee8;
+      --blue: #244d75;
+      --blue-2: #dceaf5;
+      --amber: #9a6a16;
+      --amber-2: #fbefd7;
+      --red: #b33a2c;
+      --red-2: #f6dedb;
+      --sumi: #15110e;
+      --ai: #1f3f5d;
+      --moss: #526b4a;
+      --shuiro: #b53b2d;
+      --gold: #b68b3d;
+      --white: #ffffff;
+      --shadow: 0 18px 48px rgba(34, 25, 17, 0.13);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 18px 18px, rgba(182,139,61,0.09) 0 1px, transparent 1.5px),
+        linear-gradient(180deg, #f7f1e8 0%, #f3ecdf 100%);
+      background-size: 34px 34px, auto;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: var(--blue); }
+
+    .hero {
+      min-height: 76vh;
+      display: grid;
+      align-items: end;
+      padding: 28px;
+      background:
+        linear-gradient(180deg, rgba(25, 18, 12, 0.16), rgba(19, 13, 9, 0.86)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Nachi_Falls_and_Seigantoji_Pagoda.jpg") center / cover no-repeat;
+      color: var(--white);
+    }
+
+    .hero-inner {
+      width: min(1180px, 100%);
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      width: fit-content;
+      padding: 6px 10px;
+      border: 1px solid rgba(255,255,255,0.46);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.12);
+      font-size: 13px;
+      backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      max-width: 920px;
+      margin: 0;
+      font-size: clamp(36px, 7vw, 82px);
+      line-height: 1.02;
+      letter-spacing: 0;
+      text-shadow: 0 3px 28px rgba(0,0,0,0.38);
+    }
+
+    .hero p {
+      max-width: 860px;
+      margin: 0;
+      color: rgba(255,255,255,0.9);
+      font-size: clamp(16px, 2vw, 21px);
+    }
+
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .metric {
+      padding: 14px 16px;
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 8px;
+      background: rgba(255,255,255,0.14);
+      backdrop-filter: blur(10px);
+    }
+
+    .metric b {
+      display: block;
+      font-size: 18px;
+      color: var(--white);
+    }
+
+    .metric span {
+      display: block;
+      color: rgba(255,255,255,0.78);
+      font-size: 13px;
+    }
+
+    .wrap {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 38px 0 64px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: end;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(25px, 3vw, 38px);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 620px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .band {
+      padding: 34px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .ideas {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .idea {
+      min-height: 100%;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 8px 28px rgba(32, 47, 61, 0.06);
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr 0.85fr;
+      gap: 14px;
+    }
+
+    .photo-card {
+      min-height: 260px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      border: 1px solid rgba(33,28,24,0.18);
+      background: var(--sumi);
+      box-shadow: var(--shadow);
+    }
+
+    .photo-card.tall { grid-row: span 2; min-height: 540px; }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      filter: saturate(0.96) contrast(1.04);
+      transition: transform 420ms ease;
+    }
+
+    .photo-card:hover img { transform: scale(1.035); }
+
+    .photo-caption {
+      position: absolute;
+      inset: auto 0 0;
+      padding: 44px 18px 16px;
+      color: #fff;
+      background: linear-gradient(180deg, transparent, rgba(15, 11, 8, 0.82));
+    }
+
+    .photo-caption b {
+      display: block;
+      font-size: 19px;
+      letter-spacing: 0;
+    }
+
+    .photo-caption span {
+      display: block;
+      max-width: 520px;
+      color: rgba(255,255,255,0.82);
+      font-size: 13px;
+    }
+
+    .seal {
+      display: inline-grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      border: 2px solid rgba(179,58,44,0.86);
+      border-radius: 8px;
+      color: var(--shuiro);
+      font-weight: 850;
+      line-height: 1.05;
+      text-align: center;
+      transform: rotate(-4deg);
+      background: rgba(255,255,255,0.62);
+    }
+
+    .waka {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255,255,255,0.64);
+    }
+
+    .waka p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .idea strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+
+    .idea p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      min-height: 28px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tag.green { color: var(--green); background: var(--green-2); }
+    .tag.blue { color: var(--blue); background: var(--blue-2); }
+    .tag.amber { color: var(--amber); background: var(--amber-2); }
+    .tag.red { color: var(--red); background: var(--red-2); }
+
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      padding: 12px 0;
+      background: rgba(246,240,230,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .segmented {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+
+    button {
+      appearance: none;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 9px 14px;
+      color: var(--ink);
+      background: var(--white);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    button.active {
+      border-color: var(--green);
+      color: var(--white);
+      background: var(--green);
+    }
+
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+
+    .day {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 18px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper-2);
+      box-shadow: 0 8px 28px rgba(32, 47, 61, 0.06);
+    }
+
+    .date {
+      display: grid;
+      align-content: start;
+      gap: 8px;
+      border-right: 1px solid var(--line);
+      padding-right: 16px;
+    }
+
+    .date .num {
+      font-size: 34px;
+      font-weight: 850;
+      line-height: 1;
+    }
+
+    .date .city {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .day h3 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    .day-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 16px;
+    }
+
+    .plan-list,
+    .note-list {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .plan-list li,
+    .note-list li { margin: 6px 0; }
+
+    .box {
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.68);
+    }
+
+    .box h4 {
+      margin: 0 0 8px;
+      font-size: 15px;
+    }
+
+    .assets {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .asset {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+    }
+
+    .asset h3 { margin: 8px 0 8px; }
+    .asset p { margin: 0; color: var(--muted); }
+
+    .culture {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .source-list {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    .hide { display: none; }
+
+    @media (max-width: 860px) {
+      .hero { min-height: 84vh; padding: 18px; }
+      .quick-grid, .ideas, .assets, .culture, .photo-grid { grid-template-columns: 1fr; }
+      .photo-card.tall { grid-row: auto; min-height: 360px; }
+      .section-head { display: grid; }
+      .day { grid-template-columns: 1fr; }
+      .date {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        padding-right: 0;
+        padding-bottom: 12px;
+      }
+      .day-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">V11 优化稿 · 以 V10 已锁定资产为准</span>
+      <h1>关西及熊野半岛15天亲子路书</h1>
+      <p>把原来的“景点尽量全”调整成“交通更稳、体力更顺、晚上更安全”。核心不变：关空入境、白滨海岸、熊野古道、那智火祭、京都文化、大阪收尾。</p>
+      <div class="quick-grid">
+        <div class="metric"><b>7/12</b><span>川汤绿屋已锁定，温泉区内收住</span></div>
+        <div class="metric"><b>7/13</b><span>MAGURO BLDG. 已锁定，胜浦站前闭环</span></div>
+        <div class="metric"><b>原则</b><span>山里不赶夜路，火祭日不压极限</span></div>
+        <div class="metric"><b>提醒</b><span>出发前一天复核巴士、JR、天气</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap band" id="visuals">
+      <div class="section-head">
+        <h2>旅途画面先行</h2>
+        <p>这一版把“世界遗产森林、那智火祭、海岸温泉、京都古都”的视觉记忆放到前面。画面强调祭典现场的震撼感，同时素材选择公开可展示来源，方便以后发布成网站。</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card tall">
+          <img src="https://www.tb-kumano.jp/en/wp-content/uploads/sites/2/2019/07/nachinonta.jpg" alt="那智火祭中燃烧的巨大火把" loading="lazy" />
+          <figcaption class="photo-caption">
+            <b>那智火祭 · 烈火沿着瀑布参道而下</b>
+            <span>这就是 V10 里“一生必看”的核心画面：火、瀑布、山林与神道仪式在同一条世界遗产之路上相遇。</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nachi_Falls_and_Seigantoji_Pagoda.jpg" alt="那智瀑布与青岸渡寺三重塔" loading="lazy" />
+          <figcaption class="photo-caption">
+            <b>那智瀑布 · 神佛习合</b>
+            <span>朱红三重塔与日本第一高瀑同框，是这趟文化线最有代表性的画面。</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kumano%20Kodo%20Daimonzaka.jpg" alt="熊野古道大门坂森林石阶" loading="lazy" />
+          <figcaption class="photo-caption">
+            <b>熊野古道 · 森林石阶</b>
+            <span>高大的杉木、湿润石阶、参拜者的脚步声，构成熊野最安静也最有力量的一段。</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shirahama%20Beach%2C%20Wakayama%2C%20Japan.jpg" alt="白滨白良滨海滩" loading="lazy" />
+          <figcaption class="photo-caption">
+            <b>白良滨 · 亲子松弛日</b>
+            <span>这一天不追求景点密度，重点是让身体从入境、采购、换乘里慢慢松下来。</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kawayu%20Onsen.jpg" alt="川汤温泉河岸" loading="lazy" />
+          <figcaption class="photo-caption">
+            <b>川汤温泉 · 山里收住</b>
+            <span>7月12日晚住在温泉区，是整段熊野动线最重要的安全闭环。</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap band" id="improvements">
+      <div class="section-head">
+        <h2>先说修改和完善想法</h2>
+        <p>V10 的大方向已经很好，真正需要调的是“优先级”。7月中旬的纪伊半岛湿热、雨多、巴士少，母女同行最怕的是把漂亮行程压成赶路任务。</p>
+      </div>
+      <div class="waka">
+        <span class="seal">旅<br>帖</span>
+        <p>我的优化思路是“主线要稳，枝叶要美”。每天只保留一个不可错过的核心体验，其余景点都变成顺路加分项；这样遇到高温、暴雨、排队、错过巴士时，行程还能自然折叠，不会崩盘。</p>
+      </div>
+      <br />
+      <div class="ideas">
+        <article class="idea">
+          <strong>1. 7月13日减压：高野坂改成加分项</strong>
+          <p>从川汤到新宫、宇久井、高野坂、纪伊胜浦、那智山，再去浦岛温泉，转场太多。建议主线改为“川汤退房 → 纪伊胜浦寄包 → 大门坂/那智 → 胜浦入住”，高野坂只在天气好、早班车顺、体力足时加入。</p>
+        </article>
+        <article class="idea">
+          <strong>2. 浦岛酒店不设为刚性项目</strong>
+          <p>V10 的“乌龟船”需要出发前复核；若接驳船停运或日归温泉时间不顺，直接取消，改胜浦港晚餐和早睡。第二天那智火祭才是全程高光。</p>
+        </article>
+        <article class="idea">
+          <strong>3. Day 2 和歌山二选一兜底</strong>
+          <p>奥莱采购、和歌山拉面、猫咪电车、和歌山城、黑潮号同日完成偏满。若入境后睡眠不足或奥莱采购超时，优先猫咪电车；和歌山城改为车窗外经过或直接删除。</p>
+        </article>
+        <article class="idea">
+          <strong>4. 京都住宿优先京都站八条口或九条</strong>
+          <p>你们 7月14日 22:30 才到京都，第一晚入住越简单越好。京都站八条口最省心；九条/东寺公寓适合洗衣和空间，但要确认深夜自助入住无坑。</p>
+        </article>
+        <article class="idea">
+          <strong>5. 大阪住宿建议向“闭环交通”倾斜</strong>
+          <p>若最后两天要临空城扫货和早班机，OMO7 新今宫一车到临空镇最稳。难波核心更热闹，但拖行李去机场的路径更复杂。</p>
+        </article>
+        <article class="idea">
+          <strong>6. 每天都保留“可删项”</strong>
+          <p>这趟旅行的精华不是一天打满五个点，而是母女俩在海边、古道、温泉、火祭里都能舒服地留下记忆。网页版会把每一天的可删项单独标出来。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap band" id="assets">
+      <div class="section-head">
+        <h2>已锁定资产与关键防线</h2>
+        <p>这里不展示过多个人证件信息，只保留行程执行时需要核对的住宿与交通要点。</p>
+      </div>
+      <div class="assets">
+        <article class="asset">
+          <span class="tag green">已订</span>
+          <h3>7月12日 山水馆 川汤 みどりや</h3>
+          <p>地址：Hongu-cho Kawayu 13, Tanabe, Wakayama 647-1717。含早餐、免费 WiFi。入住当天需另付少量税费。取消政策：7月7日前可免费取消。</p>
+        </article>
+        <article class="asset">
+          <span class="tag amber">已订 · 不可退</span>
+          <h3>7月13日 MAGURO BLDG.</h3>
+          <p>地址：Wakayama, Nachikatsuura, 7-6-25。标准双床房，公共卫浴，免费 WiFi。建议一到胜浦就先寄包或入住，晚上避开公共浴室高峰。</p>
+        </article>
+        <article class="asset">
+          <span class="tag blue">待锁</span>
+          <h3>7月14日-19日 京都段</h3>
+          <p>推荐优先级：京都站八条口酒店 > 九条/东寺带洗衣机公寓 > 五条无人公寓。7月14日深夜抵达，务必确认 24小时入住或自助入住。</p>
+        </article>
+        <article class="asset">
+          <span class="tag blue">待锁</span>
+          <h3>7月19日-22日 大阪段</h3>
+          <p>若重视亲子夜间安全与买东西方便，选难波核心；若重视机场与临空城闭环，选 OMO7 大阪或新今宫站边大型酒店。</p>
+        </article>
+      </div>
+    </section>
+
+    <nav class="controls" aria-label="行程筛选">
+      <div class="segmented">
+        <button class="active" data-filter="all">全部15天</button>
+        <button data-filter="locked">已订住宿段</button>
+        <button data-filter="risk">需要兜底</button>
+        <button data-filter="culture">文化重点</button>
+        <button data-filter="shopping">购物收尾</button>
+      </div>
+    </nav>
+
+    <section class="wrap band" id="timeline">
+      <div class="section-head">
+        <h2>优化后每日行程</h2>
+        <p>时间是执行框架，不是硬性军令。遇到暴雨、酷暑、排队、错过巴士时，优先保住住宿闭环和下一天出发点。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="day" data-tags="locked">
+          <div class="date"><span class="num">D1</span><span>7月9日</span><span class="city">武汉 · 香港 · 关空</span><span class="tag green">稳住入境</span></div>
+          <div>
+            <h3>抵达关西机场，完成 JR 兑换与临空镇入住</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>21:15 抵达关西机场 T1 后，先完成出关和取行李。</li>
+                <li>若 JR 绿色窗口仍开放，兑换关西广域5日券，并预约 7/10 和歌山至白滨、7/14 纪伊胜浦至新大阪的指定席。</li>
+                <li>坐一站到临空镇，入住 OMO 关西机场。</li>
+              </ul>
+              <div class="box">
+                <h4>兜底</h4>
+                <ul class="note-list">
+                  <li>若出关太晚，先入住，第二天早上再处理 JR 指定席。</li>
+                  <li>第一晚不安排夜宵远行，睡眠比仪式感重要。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="locked risk">
+          <div class="date"><span class="num">D2</span><span>7月10日</span><span class="city">临空镇 · 和歌山 · 白滨</span><span class="tag amber">二选一</span></div>
+          <div>
+            <h3>托运行李，采购户外装备，搭黑潮号进白滨</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>08:30-09:45 在 OMO 前台办理黑猫宅急便，寄往京都最终住宿。</li>
+                <li>10:00-11:15 临空城 Mont-bell 买速干衣、防晒服，现场换装。</li>
+                <li>中午抵达和歌山站，吃拉面并存包。</li>
+                <li>下午主推猫咪电车；若时间充裕再去和歌山城。</li>
+                <li>傍晚搭黑潮号到白滨，入住已订日式民宿。</li>
+              </ul>
+              <div class="box">
+                <h4>优化判断</h4>
+                <ul class="note-list">
+                  <li>猫咪电车比和歌山城更适合亲子，也更有“地方创生”故事。</li>
+                  <li>和歌山城是可删项，不要为了它压缩黑潮号前的取包时间。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="locked culture">
+          <div class="date"><span class="num">D3</span><span>7月11日</span><span class="city">白滨</span><span class="tag green">松弛日</span></div>
+          <div>
+            <h3>三段壁、千叠敷、Toretore 市场与白良滨夕阳</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>上午沿海岸线看三段壁与千叠敷。</li>
+                <li>中午去 Toretore 市场吃海鲜，可看金枪鱼解体秀。</li>
+                <li>下午留给白良滨沙滩、冷饮、拍照与休息。</li>
+              </ul>
+              <div class="box">
+                <h4>文化看点</h4>
+                <ul class="note-list">
+                  <li>三段壁连接熊野水军与源平合战的海洋史。</li>
+                  <li>白良滨的白沙修复史，是日本观光与生态工程的有趣案例。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="locked risk culture">
+          <div class="date"><span class="num">D4</span><span>7月12日</span><span class="city">白滨 · 本宫 · 川汤</span><span class="tag red">关键日</span></div>
+          <div>
+            <h3>熊野古道入门段与川汤温泉区入住</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>早上白滨退房，搭巴士前往熊野本宫大社方向。</li>
+                <li>优先完成发心门王子到本宫大社的下坡古道段。</li>
+                <li>15:15 左右去大斋原拍大鸟居，不建议拖到傍晚。</li>
+                <li>傍晚入住山水馆 川汤 みどりや，吃饭、泡汤、早睡。</li>
+              </ul>
+              <div class="box">
+                <h4>硬兜底</h4>
+                <ul class="note-list">
+                  <li>若天气暴雨或抵达本宫晚，直接取消发心门完整徒步，改本宫大社 + 大斋原 + 川汤入住。</li>
+                  <li>汤之峰壶汤作为加分项，不要为了它影响酒店晚餐或入住。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="locked risk culture">
+          <div class="date"><span class="num">D5</span><span>7月13日</span><span class="city">川汤 · 纪伊胜浦 · 那智</span><span class="tag red">已重排</span></div>
+          <div>
+            <h3>胜浦站前落点优先，那智圣境为主线</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>早上在川汤绿屋吃早餐后退房，乘山中巴士离开温泉区。</li>
+                <li>建议先到纪伊胜浦，把行李寄存或先到 MAGURO BLDG. 确认入住流程。</li>
+                <li>下午主线：大门坂、熊野那智大社、青岸渡寺、那智大瀑布。</li>
+                <li>晚上在胜浦港/站前吃饭，入住 MAGURO BLDG.，为火祭日储备体力。</li>
+              </ul>
+              <div class="box">
+                <h4>可选项</h4>
+                <ul class="note-list">
+                  <li>高野坂只在早班交通非常顺、天气晴、两人体力都好时加入。</li>
+                  <li>浦岛忘归洞不作为刚性行程；若接驳或日归温泉不顺，取消。</li>
+                  <li>公共卫浴房间建议错峰洗漱，避开 20:00-22:00。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="risk culture">
+          <div class="date"><span class="num">D6</span><span>7月14日</span><span class="city">那智火祭 · 京都</span><span class="tag red">高人流</span></div>
+          <div>
+            <h3>那智火祭后坐黑潮号北上京都</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>早上从纪伊胜浦站前坐巴士上那智山，现场以安全和遮阳为第一优先。</li>
+                <li>13:00 前进入瀑布参道附近位置，14:00 观看火祭高潮。</li>
+                <li>仪式结束后立即下山回胜浦站，不恋战。</li>
+                <li>18:04 左右搭黑潮号北上，新大阪换乘，深夜到京都入住。</li>
+              </ul>
+              <div class="box">
+                <h4>火祭装备</h4>
+                <ul class="note-list">
+                  <li>深色棉 T、湿巾、小毛巾、现金、水、充电宝。</li>
+                  <li>避免穿浅色和化纤外套，烟尘与热浪都很真实。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="culture">
+          <div class="date"><span class="num">D7</span><span>7月15日</span><span class="city">京都西北</span><span class="tag blue">经典</span></div>
+          <div>
+            <h3>岚山、天龙寺、渡月桥与金阁寺</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>上午岚山竹林、天龙寺、渡月桥，节奏放慢。</li>
+                <li>下午金阁寺，看北山文化的权力美学。</li>
+                <li>晚上京都站或住宿附近用餐，不再跨城。</li>
+              </ul>
+              <div class="box">
+                <h4>优化判断</h4>
+                <ul class="note-list">
+                  <li>前一天深夜抵达京都，这天不安排早起硬冲。</li>
+                  <li>若高温明显，删掉部分步行街，保留天龙寺庭园和金阁寺。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="risk">
+          <div class="date"><span class="num">D8</span><span>7月16日</span><span class="city">琵琶湖</span><span class="tag amber">看天气</span></div>
+          <div>
+            <h3>琵琶湖山谷与湖畔骑行</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>从京都搭 JR 湖西线方向前往滋贺。</li>
+                <li>天气好时预约琵琶湖山谷，缆车上山看湖景。</li>
+                <li>下午坚田或湖畔短距离骑行，控制在 60-90 分钟。</li>
+              </ul>
+              <div class="box">
+                <h4>替代方案</h4>
+                <ul class="note-list">
+                  <li>若强风、雷雨或缆车暂停，改大津/近江神宫/湖边咖啡，别硬上山。</li>
+                  <li>滑索类活动务必提前确认年龄、身高、天气限制。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="culture">
+          <div class="date"><span class="num">D9</span><span>7月17日</span><span class="city">奈良 · 宇治</span><span class="tag blue">文化线</span></div>
+          <div>
+            <h3>东大寺、奈良小鹿与平等院凤凰堂</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>住九条时优先考虑近铁到近铁奈良，离奈良公园更近。</li>
+                <li>上午奈良公园、东大寺；下午转宇治平等院。</li>
+                <li>傍晚回京都，鸭川散步作为体力允许时的轻松项。</li>
+              </ul>
+              <div class="box">
+                <h4>文化看点</h4>
+                <ul class="note-list">
+                  <li>东大寺是奈良时代国家佛教与国难信仰的象征。</li>
+                  <li>平等院是藤原家族把“西方极乐净土”搬到现世的建筑理想。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="culture risk">
+          <div class="date"><span class="num">D10</span><span>7月18日</span><span class="city">南禅寺 · 贵船</span><span class="tag amber">排队日</span></div>
+          <div>
+            <h3>水路阁、叡山电铁与贵船神社</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>上午南禅寺水路阁，避开午后热浪。</li>
+                <li>中午前后去出町柳，搭叡山电铁进洛北。</li>
+                <li>贵船神社、水占卜、川床或流水素面视排队情况决定。</li>
+              </ul>
+              <div class="box">
+                <h4>兜底</h4>
+                <ul class="note-list">
+                  <li>流水素面排队长时不要死等，贵船本身的水神文化已经足够精彩。</li>
+                  <li>贵船回程人多，预留足够下山和换乘时间。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="shopping culture">
+          <div class="date"><span class="num">D11</span><span>7月19日</span><span class="city">京都 · 大阪</span><span class="tag blue">换城</span></div>
+          <div>
+            <h3>清水寺晨间散步，转场大阪难波</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>若愿意早起，清水寺、二年坂、三年坂放在清晨。</li>
+                <li>回酒店取行李，中午前后从京都转大阪。</li>
+                <li>下午难波八坂神社、道顿堀，晚上不要逛太晚。</li>
+              </ul>
+              <div class="box">
+                <h4>住宿选择</h4>
+                <ul class="note-list">
+                  <li>难波核心适合吃逛。</li>
+                  <li>新今宫/OMO7 适合 7/22 临空城和 7/23 机场闭环。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="shopping">
+          <div class="date"><span class="num">D12</span><span>7月20日</span><span class="city">大阪梅田</span><span class="tag green">室内</span></div>
+          <div>
+            <h3>梅田 IP、家电、手办与摩天轮</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>友都八喜梅田：家电、模型、游戏。</li>
+                <li>LUCUA：任天堂、宝可梦、吉卜力等官方周边。</li>
+                <li>晚上 HEP FIVE 摩天轮，看大阪城市夜景。</li>
+              </ul>
+              <div class="box">
+                <h4>实用提醒</h4>
+                <ul class="note-list">
+                  <li>梅田地下街复杂，先把集合点设成“JR大阪站中央口”这类清楚地标。</li>
+                  <li>购物战利品当天不要买到手提崩溃，留一部分给临空城。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="shopping culture">
+          <div class="date"><span class="num">D13</span><span>7月21日</span><span class="city">中之岛 · 大阪港</span><span class="tag blue">亲子</span></div>
+          <div>
+            <h3>大阪市立科学馆与天保山海上日落</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>上午大阪市立科学馆，适合初高中生动手互动。</li>
+                <li>下午休息后去大阪港。</li>
+                <li>傍晚天保山大摩天轮，天气好时排透明车厢。</li>
+              </ul>
+              <div class="box">
+                <h4>兜底</h4>
+                <ul class="note-list">
+                  <li>若暴雨或视野差，摩天轮可取消，改室内购物或早回酒店整理行李。</li>
+                  <li>透明车厢排队过长时普通车厢即可，别把晚饭时间拖没。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="shopping locked">
+          <div class="date"><span class="num">D14</span><span>7月22日</span><span class="city">大阪 · 临空镇</span><span class="tag green">收口</span></div>
+          <div>
+            <h3>临空城奥特莱斯扫货，回 OMO 关西机场打包</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>从大阪住宿地出发前往临空镇。</li>
+                <li>13:00-18:00 临空城奥特莱斯补货。</li>
+                <li>晚上入住 OMO 关西机场，集中打包，确认第二天证件和航班。</li>
+              </ul>
+              <div class="box">
+                <h4>优化判断</h4>
+                <ul class="note-list">
+                  <li>这一天不要安排市区景点，把购物和打包做完整。</li>
+                  <li>OMO 与车站连廊相连，是早班机最省心的收尾。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="day" data-tags="locked">
+          <div class="date"><span class="num">D15</span><span>7月23日</span><span class="city">关空 · 香港 · 武汉</span><span class="tag green">返程</span></div>
+          <div>
+            <h3>临空镇一站到机场，顺利返程</h3>
+            <div class="day-grid">
+              <ul class="plan-list">
+                <li>07:30 左右退房，走连廊到临空镇站。</li>
+                <li>坐一站到关西机场 T1，办理国际航班值机。</li>
+                <li>搭乘国泰航空 CX503 返程。</li>
+              </ul>
+              <div class="box">
+                <h4>最后检查</h4>
+                <ul class="note-list">
+                  <li>护照、机票、退税商品、充电宝随身携带。</li>
+                  <li>液体、刀具、剪刀、工具类不要放随身包。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap band" id="culture">
+      <div class="section-head">
+        <h2>文化讲解主线</h2>
+        <p>给孩子讲日本文化时，不必背年份。抓住“地方创生、神佛习合、自然崇拜、战国交通、近代工业化”这几根线，整趟旅程会连起来。</p>
+      </div>
+      <div class="culture">
+        <article class="idea"><strong>猫咪电车</strong><p>从亏损地方铁路到“小玉站长”带来的观光复兴，是日本地方创生最可爱的案例之一。</p></article>
+        <article class="idea"><strong>熊野古道</strong><p>这不是普通徒步，而是古代人前往“神佛净土”的朝圣路。发心门王子到本宫大社适合第一次体验。</p></article>
+        <article class="idea"><strong>那智瀑布</strong><p>瀑布本身被视为神明，旁边又有佛教寺院青岸渡寺，这就是日本典型的神佛习合。</p></article>
+        <article class="idea"><strong>南禅寺水路阁</strong><p>红砖水渠把琵琶湖水引入京都，是古都走向近代电力、工业与城市更新的证据。</p></article>
+      </div>
+    </section>
+
+    <section class="wrap band" id="checklist">
+      <div class="section-head">
+        <h2>出发前一天复核清单</h2>
+        <p>真正让行程安全顺利的不是写得更满，而是把当天不确定性提前消掉。</p>
+      </div>
+      <div class="ideas">
+        <article class="idea"><strong>交通</strong><p>复核 JR 指定席、白滨到本宫巴士、川汤到胜浦方向巴士、胜浦到那智山火祭临时巴士。</p></article>
+        <article class="idea"><strong>住宿</strong><p>京都与大阪一旦锁定，把完整地址、电话、入住方式写进黑猫运单与离线备忘录。</p></article>
+        <article class="idea"><strong>天气</strong><p>雷雨时删山路，酷暑时删暴走，台风或强风时删琵琶湖山谷和摩天轮。</p></article>
+        <article class="idea"><strong>现金</strong><p>熊野山区、那智火祭摊位、巴士、小店都可能不稳定支持电子支付，现金比想象中重要。</p></article>
+        <article class="idea"><strong>火祭</strong><p>深色衣物、湿毛巾、水、防晒、充电宝；不穿白衣，不站得过近，不为了拍照越线。</p></article>
+        <article class="idea"><strong>离线</strong><p>Google Maps 收藏住宿、车站、巴士站；把住宿确认 PDF、护照照片、JR 凭证离线保存。</p></article>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <p>网页版本：V11 优化稿。依据：用户提供的 V10 攻略文本、7月12日与7月13日住宿确认单、熊野地区官方旅游资料与行程可行性判断。执行前请以 JR、巴士公司、酒店官网和 Google Maps 当日信息为准。</p>
+        <ul class="source-list">
+          <li><a href="https://www.tb-kumano.jp/en/places/kawayu/" target="_blank" rel="noreferrer">熊野官方旅游资料：川汤温泉</a></li>
+          <li><a href="https://www.tb-kumano.jp/en/places/katsuura/" target="_blank" rel="noreferrer">熊野官方旅游资料：纪伊胜浦</a></li>
+          <li><a href="https://www.tb-kumano.jp/en/places/nachisan/" target="_blank" rel="noreferrer">熊野官方旅游资料：那智山</a></li>
+          <li><a href="https://www.kumano-travel.com/en/search?category_type=categorytypeaccommodation" target="_blank" rel="noreferrer">Kumano Travel 住宿检索</a></li>
+        </ul>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll("[data-filter]");
+    const days = document.querySelectorAll(".day");
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const filter = button.dataset.filter;
+        buttons.forEach((item) => item.classList.remove("active"));
+        button.classList.add("active");
+        days.forEach((day) => {
+          const tags = day.dataset.tags || "";
+          day.classList.toggle("hide", filter !== "all" && !tags.includes(filter));
+        });
+      });
+    });
+  </script>
+</body>
+</html>
